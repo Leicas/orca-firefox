@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 2,
+  "id": "firefox-control",
+  "name": "Firefox Control",
+  "version": "0.1.0",
+  "description": "Lets every agent Orca launches drive your real Firefox: tabs, clicks, typing, forms, screenshots, console and network logs. Needs the Claude Code Bridge for Firefox add-on.",
+  "author": { "name": "Leicas", "url": "https://github.com/Leicas" },
+  "repository": "https://github.com/Leicas/orca-firefox",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.276" },
+  "execution": "declarative",
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "firefox",
+        "command": "npx",
+        "args": ["-y", "@llyfn/claude-in-firefox@0.5.0", "mcp"]
+      }
+    ]
+  }
+}
